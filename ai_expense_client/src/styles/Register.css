@@ -1,0 +1,123 @@
+/* ---------- Background Wrapper ---------- */
+.register-wrapper {
+  background: linear-gradient(135deg, #eef1ff, #f7f3ff, #ffffff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Glowing Blobs */
+.register-wrapper::before,
+.register-wrapper::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.55;
+}
+
+.register-wrapper::before {
+  background: #9377ff;
+  width: 420px;
+  height: 420px;
+  top: -60px;
+  left: -50px;
+}
+
+.register-wrapper::after {
+  background: #ff66c4;
+  width: 380px;
+  height: 380px;
+  bottom: -60px;
+  right: -50px;
+}
+
+/* ---------- Glass Card ---------- */
+.register-card {
+  width: 480px;
+  padding: 42px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.48);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.58);
+  box-shadow: 0 12px 45px rgba(0, 0, 0, 0.12);
+  animation: floatCard 4s ease-in-out infinite;
+}
+
+/* Floating animation */
+@keyframes floatCard {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+/* ---------- Title ---------- */
+.register-title {
+  font-size: 30px;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 25px;
+  background: linear-gradient(90deg, #4f46e5, #b026ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ---------- Input Group Styling ---------- */
+.input-group {
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.input-group-text {
+  background: #f1f2ff;
+  border: none;
+  padding: 14px 16px;
+  font-size: 18px;
+  color: #6d4aff;
+}
+
+.form-control {
+  border: none !important;
+  background: #f1f2ff;
+  padding: 14px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.form-control:focus {
+  background: #ffffff;
+  box-shadow: 0 0 10px #7b61ff88 !important;
+}
+
+/* ---------- Submit Button ---------- */
+.btn-primary {
+  background: linear-gradient(120deg, #4f46e5, #7b61ff, #b026ff);
+  border: none;
+  padding: 14px;
+  font-size: 18px;
+  border-radius: 16px;
+  transition: 0.35s;
+}
+
+.btn-primary:hover {
+  background-position: right;
+  transform: scale(1.04);
+  box-shadow: 0 6px 22px rgba(123, 97, 255, 0.45);
+}
+
+/* ---------- Login Text ---------- */
+.login-link {
+  color: #6b4eff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.login-link:hover {
+  text-decoration: underline;
+  letter-spacing: 0.5px;
+}

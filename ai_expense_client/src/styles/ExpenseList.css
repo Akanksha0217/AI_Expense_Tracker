@@ -1,0 +1,215 @@
+/* ExpenseList.css */
+*{
+  padding: 0%;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.expense-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  background: linear-gradient(90deg, #f63b3b, #0d0d0d);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* Overall page background */
+.expense-wrapper {
+  min-height: 100vh;
+  margin: 0;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: linear-gradient(135deg, #db5de4, #7684ec);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card container */
+.expense-card {
+  /* background: #ffffff; */
+  background: linear-gradient(135deg, #db5de4, #7684ec);
+  /* border-radius: 15px; */
+  padding: 30px;
+  max-width: 900px;
+  width: 100%;
+  /* box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.expense-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Title styling */
+.expense-title {
+  font-size: 2rem;
+  color: #1f2937;
+  margin-bottom: 20px;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 25px;
+  justify-content: center;
+}
+
+.filters select,
+.filters input[type="date"] {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.filters select:hover,
+.filters input[type="date"]:hover,
+.filters select:focus,
+.filters input[type="date"]:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 8px rgba(59, 130, 246, 0.2);
+}
+
+.filters button {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filters button:hover {
+  background-color: #2563eb;
+  transform: scale(1.05);
+}
+
+/* Table styling */
+.expense-table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  border-radius: 12px;
+  overflow: hidden;
+  background-color:#FFFDE1;
+}
+
+.expense-table thead {
+  background: linear-gradient(90deg, #d43bf6, #f218f2);
+  color: white;
+}
+
+.expense-table th,
+.expense-table td {
+  padding: 12px 15px;
+  text-align: left;
+  transition: all 0.3s ease;
+  background-color:linear-gradient(90deg, #d59987, #eb88eb); ;
+}
+
+.expense-table tbody tr {
+  background-color:linear-gradient(90deg, #e0947c, #eb88eb); ;
+  border-bottom: 1px solid #e2e8f0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.expense-table tbody tr:hover {
+  background-color: #e0f2fe;
+  transform: scale(1.02);
+  box-shadow: 0 5px 15px rgba(59, 130, 246, 0.1);
+}
+
+/* Action buttons */
+.btn-edit,
+.btn-delete,
+.btn-save {
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  padding: 6px 8px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-edit {
+  color: #fbbf24;
+}
+
+.btn-edit:hover {
+  color: #f59e0b;
+  transform: scale(1.2);
+}
+
+.btn-delete {
+  color: #ef4444;
+}
+
+.btn-delete:hover {
+  color: #dc2626;
+  transform: scale(1.2);
+}
+
+.btn-save {
+  background-color: #10b981;
+  color: white;
+  padding: 6px 14px;
+}
+
+.btn-save:hover {
+  background-color: #059669;
+  transform: scale(1.05);
+}
+
+/* Input fields inside table */
+.expense-table input,
+.expense-table select {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.expense-table input:focus,
+.expense-table select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 6px rgba(59, 130, 246, 0.2);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .expense-card {
+    padding: 20px;
+  }
+
+  .filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .expense-table th,
+  .expense-table td {
+    padding: 10px;
+  }
+
+  .expense-table {
+    font-size: 0.9rem;
+  }
+}

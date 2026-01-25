@@ -1,0 +1,73 @@
+/* Page background */
+.analytics-wrapper {
+  min-height: 100vh;
+  padding: 40px 24px;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: #e5e7eb;
+}
+
+/* Title */
+.analytics-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 30px;
+  letter-spacing: 0.5px;
+}
+
+/* Summary box */
+.summary-box {
+  max-width: 320px;
+  margin: 0 auto 40px;
+  padding: 20px;
+  text-align: center;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.summary-box h3 {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: #38bdf8;
+}
+
+/* Charts layout */
+.charts-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Chart cards */
+.chart-card {
+  padding: 24px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.45);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.chart-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.6);
+}
+
+.chart-card h3 {
+  text-align: center;
+  margin-bottom: 18px;
+  font-weight: 500;
+  color: #e2e8f0;
+}
+
+/* Loading text */
+.loading {
+  color: #94a3b8;
+  text-align: center;
+  font-size: 1.1rem;
+  margin-top: 100px;
+}

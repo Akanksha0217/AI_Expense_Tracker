@@ -1,0 +1,143 @@
+/* ---------- Full Page Gradient Background ---------- */
+.login-wrapper {
+  background: linear-gradient(135deg, #eef1ff, #f7f3ff, #ffffff);
+  min-height: 100vh;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+  position: relative;
+}
+
+/* Glowing Blobs */
+.login-wrapper::before,
+.login-wrapper::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.55;
+}
+
+.login-wrapper::before {
+  background: #9377ff;
+  width: 400px;
+  height: 400px;
+  top: -40px;
+  left: -40px;
+}
+
+.login-wrapper::after {
+  background: #ff66c4;
+  width: 350px;
+  height: 350px;
+  bottom: -40px;
+  right: -40px;
+}
+
+/* ---------- Glass Card ---------- */
+.login-card {
+  width: 460px;
+  padding: 42px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  box-shadow: 0 12px 45px rgba(0, 0, 0, 0.12);
+  animation: floatCard 4s ease-in-out infinite;
+}
+
+/* Floating animation */
+@keyframes floatCard {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+/* ---------- Heading ---------- */
+.login-title {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 4px;
+  text-align: center;
+  background: linear-gradient(90deg, #4f46e5, #b026ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.login-subtitle {
+  text-align: center;
+  font-size: 16px;
+  opacity: 0.7;
+  margin-bottom: 28px;
+}
+
+/* ---------- Input Group ---------- */
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #4f46e5;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 15px;
+  border-radius: 14px;
+  border: none;
+  background: #f1f2ff;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.input-group input:focus {
+  outline: none;
+  background: #fff;
+  box-shadow: 0 0 10px #7b61ff88;
+}
+
+/* ---------- Login Button ---------- */
+.btn-login {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  background: linear-gradient(120deg, #4f46e5, #7b61ff, #b026ff);
+  background-size: 200%;
+  color: white;
+  cursor: pointer;
+  transition: 0.35s ease;
+  margin-top: 8px;
+}
+
+.btn-login:hover {
+  background-position: right;
+  transform: scale(1.04);
+  box-shadow: 0 6px 22px rgba(123, 97, 255, 0.45);
+}
+
+/* ---------- Register Text ---------- */
+.register-text {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 15px;
+}
+
+.register-text span {
+  color: #6b4eff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.register-text span:hover {
+  text-decoration: underline;
+  letter-spacing: 0.5px;
+}
